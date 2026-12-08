@@ -247,6 +247,36 @@ def evaluate(model, tokenizer, test_rows, max_new_tokens, batch_size=16):
     return metrics, outputs
 
 
+def fix_special_tokens(model, tokenizer, rows):
+    """Make sure every token id we use exists in the model's embedding table.
+
+    JumpStart's fine-tuning recipe can save a tokenizer with an extra pad token whose id is past the end of the
+    model's vocabulary. Padding with it crashes on GPU ("index out of bounds" in a CUDA gather kernel).
+    In that case, pad with the end-of-text token instead (the usual choice for Llama).
+    """
+    vocab = model.get_input_embeddings().num_embeddings
+    print(
+        f"Tokens: embedding rows={vocab}, len(tokenizer)={len(tokenizer)}, "
+        f"pad={tokenizer.pad_token!r}({tokenizer.pad_token_id}), eos={tokenizer.eos_token!r}({tokenizer.eos_token_id}), "
+        f"bos={tokenizer.bos_token!r}({tokenizer.bos_token_id})"
+    )
+    if tokenizer.eos_token_id is None or tokenizer.eos_token_id >= vocab:
+        raise ValueError(f"The tokenizer's end-of-text token id {tokenizer.eos_token_id} is outside the model's vocabulary ({vocab}).")
+    if tokenizer.pad_token_id is None or tokenizer.pad_token_id >= vocab:
+        print(f"Pad token id {tokenizer.pad_token_id} is not usable; padding with the end-of-text token instead.")
+        tokenizer.pad_token = tokenizer.eos_token
+    model.config.pad_token_id = tokenizer.pad_token_id
+    if getattr(model, "generation_config", None) is not None:
+        model.generation_config.pad_token_id = tokenizer.pad_token_id
+
+    # Check the actual training and test text too.
+    sample = [r["prompt"] + RESPONSE_MARKER + r.get("completion", "") for r in rows]
+    max_id = max(max(ids) for ids in tokenizer(sample)["input_ids"] if ids)
+    if max_id >= vocab:
+        raise ValueError(f"The data uses token id {max_id}, but the model only has {vocab} embedding rows.")
+    print(f"Token check OK (largest token id in the data: {max_id}, pad id: {tokenizer.pad_token_id}).")
+
+
 def print_metrics(name, metrics):
     print(f"\n=== {name} ===")
     for k, v in metrics.items():
@@ -268,8 +298,6 @@ def main():
     model_dir = find_model_dir(p["model"])
     print("Starting model:", model_dir)
     tokenizer = AutoTokenizer.from_pretrained(model_dir)
-    if tokenizer.pad_token is None:
-        tokenizer.pad_token = tokenizer.eos_token
 
     train_rows = read_jsonl(os.path.join(p["data"], "train.jsonl"))
     test_rows = read_jsonl(os.path.join(p["data"], "test.jsonl"))
@@ -281,7 +309,8 @@ def main():
     results = {"settings": vars(args)}
 
     # 1. Baseline: score the starting (SFT) model.
-    model = AutoModelForCausalLM.from_pretrained(model_dir, torch_dtype=dtype)
+    model = AutoModelForCausalLM.from_pretrained(model_dir, dtype=dtype)
+    fix_special_tokens(model, tokenizer, train_rows + test_rows)
     if use_gpu:
         model.to("cuda")
     if not args.skip_baseline_eval:
