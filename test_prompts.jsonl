@@ -1,0 +1,50 @@
+{"id": 0, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: science fair the 24th of October 2026, 11:00 at Lincoln Elementary. It should take a quick 15 min. Diego will join."}
+{"id": 1, "prompt": "Extract the event details from this message.\n\nMessage: don't forget project kickoff 2pm Dec 24th 2026 at the community center for 1.5 hours"}
+{"id": 2, "prompt": "Extract the event details from this message.\n\nMessage: Hannah and Grace and I are meeting for the project kickoff on the 16th of July 2027 at 14:00 for 1 hour."}
+{"id": 3, "prompt": "Extract the event details from this message.\n\nMessage: Booked the board meeting at the main office for the 9th of September 2026 starting at 1pm. cc Ethan"}
+{"id": 4, "prompt": "Extract the event details from this message.\n\nMessage: don't forget board meeting 10am the 6th of August 2026 on Zoom for 1.5 hours"}
+{"id": 5, "prompt": "Extract the event details from this message.\n\nMessage: Booked the piano lesson at the school gym for December 4, 2027 starting at 14:30 for two hours. cc Priya and Diego"}
+{"id": 6, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: board meeting Jan 6th 2026, 11 o'clock in the morning. It should take a quick 15 min. Kenji and Alex will join."}
+{"id": 7, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: office hours 2027-10-05, 7:30pm. It should take 1 hour. Jordan and Olivia will join."}
+{"id": 8, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: study group, 3:45 in the afternoon on Jan 7th 2026 at the downtown studio for 30 minutes."}
+{"id": 9, "prompt": "Extract the event details from this message.\n\nMessage: Booked the data science reading group at the school gym for 2026-10-18 starting at 07:45 for a quick 15 min. cc Sofia"}
+{"id": 10, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: AI ethics workshop 2026-07-05, 11:15 AM at the downtown studio. Omar will join."}
+{"id": 11, "prompt": "Extract the event details from this message.\n\nMessage: FYI the volunteer orientation moved to 2026-12-24 at 7:00 PM at Building 7. Blocked 1 hour. Olivia confirmed."}
+{"id": 12, "prompt": "Extract the event details from this message.\n\nMessage: Booked the volunteer orientation at Room 204 for the 28th of May 2027 starting at 3:15 in the afternoon for an hour. cc Lucas and Omar"}
+{"id": 13, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the AI ethics workshop on May 10th, 2027 at 16:00 at the school gym? Inviting Maria, Diego and Mei."}
+{"id": 14, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the hackathon kickoff on September 13, 2026 at 19:00 at Conference Room B for 45 mins? Inviting Aisha and Priya."}
+{"id": 15, "prompt": "Extract the event details from this message.\n\nMessage: don't forget project kickoff 8:30am 4/12/2027 at the downtown studio w/ Sofia"}
+{"id": 16, "prompt": "Extract the event details from this message.\n\nMessage: Booked the customer demo for November 16, 2026 starting at 14:00. cc Kenji and Fatima"}
+{"id": 17, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the model review on November 2nd, 2026 at noon on Microsoft Teams for two hours? Inviting Noah."}
+{"id": 18, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: coffee chat, 3:30 in the afternoon on Dec 27th 2027 at the downtown studio."}
+{"id": 19, "prompt": "Extract the event details from this message.\n\nMessage: Booked the design critique at the library for the 6th of May 2026 starting at 1:30 PM for 60 minutes. cc Omar"}
+{"id": 20, "prompt": "Extract the event details from this message.\n\nMessage: FYI the science fair moved to April 25, 2027 at 12:45 in the afternoon at Conference Room B. Ethan, Maria and Hannah confirmed."}
+{"id": 21, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the dentist appointment on November 23, 2026 at 10:45 in the morning at Conference Room B for 60 minutes? Inviting Diego and Kenji."}
+{"id": 22, "prompt": "Extract the event details from this message.\n\nMessage: don't forget code review 12:00 PM Aug 11th 2026 at Building 7 for an hour w/ Ethan and Fatima"}
+{"id": 23, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: design critique, 9:45 AM on 2026-10-12 at the main office for a quick 15 min. Attendees: Omar and Sam."}
+{"id": 24, "prompt": "Extract the event details from this message.\n\nMessage: FYI the AI ethics workshop moved to 9/9/2026 at 1 o'clock in the afternoon at Room 204. Blocked three hours. Omar, Sam and Sofia confirmed."}
+{"id": 25, "prompt": "Extract the event details from this message.\n\nMessage: Booked the data science reading group at Cafe Lumen for the 23rd of June 2027 starting at 7:00 AM for an hour. cc Jordan"}
+{"id": 26, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: customer demo 6/6/2027, 2:15 in the afternoon at the school gym. Aisha will join."}
+{"id": 27, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: design critique, 10:45 on Oct 22nd 2026 at Room 204. Attendees: Aisha and Fatima."}
+{"id": 28, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: code review 3/14/2026, 2pm. It should take an hour and a half. Ethan and Kenji will join."}
+{"id": 29, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the office hours on the 27th of April 2026 at 11:15 AM at the community center for 90 minutes? Inviting Noah."}
+{"id": 30, "prompt": "Extract the event details from this message.\n\nMessage: Olivia, Sofia and Ethan and I are meeting for the volunteer orientation on November 20th, 2027 at 10:30 in the morning at the community center for an hour and a half."}
+{"id": 31, "prompt": "Extract the event details from this message.\n\nMessage: FYI the hackathon kickoff moved to Nov 5th 2027 at 9:30 AM. Blocked 2 hours. Alex and Liam confirmed."}
+{"id": 32, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: hiring sync December 9, 2027, 16:30 at Cafe Lumen. It should take 3 hrs. Lucas, Jordan and Grace will join."}
+{"id": 33, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the study group on the 4th of July 2026 at 8am for two hours?"}
+{"id": 34, "prompt": "Extract the event details from this message.\n\nMessage: don't forget parent-teacher conference 10:30 AM May 8th, 2027 at the school gym for 45 mins w/ Priya and Sam"}
+{"id": 35, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: lunch and learn, 9:30 AM on 9/15/2027 at the park pavilion for 2 hours. Attendees: Sofia and Omar."}
+{"id": 36, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the parent-teacher conference on the 14th of June 2027 at 11am at the school gym for 45 mins? Inviting Noah, Kenji and Ethan."}
+{"id": 37, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the team standup on May 20th, 2027 at 10:45 in the morning at Room 204 for 2 hours? Inviting Diego and Jordan."}
+{"id": 38, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: hackathon kickoff, 3:45 PM on November 8th, 2027. Attendees: Hannah and Kenji."}
+{"id": 39, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: design critique 2/6/2026, 9am at the park pavilion. It should take three hours. Fatima will join."}
+{"id": 40, "prompt": "Extract the event details from this message.\n\nMessage: I'm scheduling for the science fair on May 9th 2026 at 9:30 AM at Conference Room B for 3 hrs."}
+{"id": 41, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the budget review on 12/26/2027 at 7 o'clock in the morning?"}
+{"id": 42, "prompt": "Extract the event details from this message.\n\nMessage: don't forget hiring sync 11:45am March 7th, 2027 for an hour w/ Aisha, Mei and Diego"}
+{"id": 43, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: hiring sync the 22nd of September 2026, 10:15am on Zoom. It should take a quick 15 min. Omar will join."}
+{"id": 44, "prompt": "Extract the event details from this message.\n\nMessage: Hey! Can we do the design critique on the 28th of January 2027 at 5pm on Zoom for 1 hour?"}
+{"id": 45, "prompt": "Extract the event details from this message.\n\nMessage: Reminder: AI ethics workshop December 20th, 2027, 9am at Building 7. It should take 90 minutes."}
+{"id": 46, "prompt": "Extract the event details from this message.\n\nMessage: Mei, Fatima and Priya and I are meeting for the lunch and learn on March 16th, 2026 at 10 o'clock in the morning."}
+{"id": 47, "prompt": "Extract the event details from this message.\n\nMessage: Grace and Jordan and I are meeting for the launch retro on the 29th of May 2026 at 7:15 AM at the main office for 1 hour."}
+{"id": 48, "prompt": "Extract the event details from this message.\n\nMessage: Sofia and I are meeting for the parent-teacher conference on 2026-02-17 at 09:15 for 15 minutes."}
+{"id": 49, "prompt": "Extract the event details from this message.\n\nMessage: Please add to the calendar: board meeting, 1:00 PM on 11/18/2026 at the downtown studio."}
